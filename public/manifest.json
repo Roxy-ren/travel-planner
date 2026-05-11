@@ -1,0 +1,9 @@
+{
+  "name": "AI Travel Planner",
+  "short_name": "TravelPlan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#e94560",
+  "icons": []
+}
