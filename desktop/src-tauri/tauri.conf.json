@@ -1,0 +1,17 @@
+{
+  "build": {
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../../dist"
+  },
+  "app": {
+    "title": "AI Travel Planner",
+    "windows": [
+      {
+        "title": "AI Travel Planner",
+        "width": 480,
+        "height": 800,
+        "resizable": true
+      }
+    ]
+  }
+}
