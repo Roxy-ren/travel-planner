@@ -6,7 +6,8 @@ class WeatherAgent(BaseAgent):
     name = "Weather"
 
     async def execute(self, input_data: dict) -> dict:
-        days_count = input_data.get("days", 7)
+        raw_days = input_data.get("days", 7)
+        days_count = len(raw_days) if isinstance(raw_days, list) else raw_days
         start_str = input_data.get("start_date", "2026-06-01")
         start = datetime.strptime(start_str, "%Y-%m-%d")
 

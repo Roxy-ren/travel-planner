@@ -10,7 +10,8 @@ class BudgetAgent(BaseAgent):
 
     async def execute(self, input_data: dict) -> dict:
         budget_tier = input_data.get("budget", "mid")
-        days = input_data.get("days", 7)
+        raw_days = input_data.get("days", 7)
+        days = len(raw_days) if isinstance(raw_days, list) else raw_days
         people = input_data.get("people", 1)
         prices = self.kb.get_prices(budget_tier)
 
