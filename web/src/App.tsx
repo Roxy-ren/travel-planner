@@ -1,11 +1,17 @@
 import { Routes, Route } from 'react-router-dom';
+import HomePage from './pages/HomePage';
+import PlanningPage from './pages/PlanningPage';
+import ResultPage from './pages/ResultPage';
+import HistoryPage from './pages/HistoryPage';
 
 export default function App() {
   return (
-    <div className="max-w-2xl mx-auto px-4 py-8">
-      <h1 className="text-2xl font-bold text-rose-500">AI Travel Planner</h1>
+    <div className="max-w-2xl mx-auto px-4 py-8 min-h-screen">
       <Routes>
-        <Route path="/" element={<div>Home</div>} />
+        <Route path="/" element={<HomePage />} />
+        <Route path="/planning" element={<PlanningPage />} />
+        <Route path="/result" element={<ResultPage />} />
+        <Route path="/history" element={<HistoryPage />} />
       </Routes>
     </div>
   );
